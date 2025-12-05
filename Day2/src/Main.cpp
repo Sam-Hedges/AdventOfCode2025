@@ -56,7 +56,7 @@ bool IsSequence(unsigned long long Val)
 		if(Len % p != 0)
 			continue; // p must divide the total length
 
-		// Compute 10^p on the fly
+		// Compute 10^p
 		unsigned long long Mod = 1;
 		for(int i = 0; i < p; i++)
 			Mod *= 10;
@@ -126,6 +126,8 @@ int main(int Argc, char **Argv)
 			Iterator++;
 		}
 		RangesCount = Iterator;
+
+		InputFile.close();
 	}
 
 	unsigned long long Result = 0;

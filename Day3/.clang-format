@@ -1,0 +1,18 @@
+BasedOnStyle: LLVM                    # Start from the LLVM base style as a baseline
+IndentWidth: 4                        # Each indentation level equals 4 columns
+TabWidth: 4                           # A tab character represents 4 spaces visually
+UseTab: Always                        # Always use tabs for indentation (no spaces)
+ColumnLimit: 100                      # Max line length (0 = Disable automatic line wrapping)
+BreakBeforeBraces: Allman             # Keep opening braces on new line
+ReflowComments: true                  # Reformat or rewrap comment text
+IndentCaseLabels: true                # Indent case labels inside a switch statement
+AlignConsecutiveAssignments: true     # Vertically align multiple = assignments : TO BE DETERMINED WHETHER I LIKE THIS
+
+# --- Spacing Rules ---
+SpaceBeforeParens: Never              # No space before ( in if(), for(), functions, etc.
+SpacesBeforeTrailingComments: 1       # Keep 1 space before inline comments
+SpaceInEmptyParentheses: false        # No space in empty parentheses: Foo()
+SpacesInParentheses: false            # No spaces inside ( )
+SpacesInSquareBrackets: false         # No spaces inside [ ]
+SpaceAfterCStyleCast: false           # No space after (Type)cast
+SpaceAfterLogicalNot: false           # !condition (no space)

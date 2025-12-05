@@ -1,0 +1,7 @@
+[
+{
+    "directory": "C:/GamesDevelopment/AdventOfCode2025/Day3",
+    "command": "cl -EHsc -std:c++17 -c C:/GamesDevelopment/AdventOfCode2025/Day3/src/Main.cpp",
+    "file": "C:/GamesDevelopment/AdventOfCode2025/Day3/src/Main.cpp"
+}
+]
